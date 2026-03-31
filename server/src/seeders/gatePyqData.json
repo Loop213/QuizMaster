@@ -1,0 +1,206 @@
+[
+  {
+    "title": "GATE 2024 - Computer Networks",
+    "year": 2024,
+    "subject": "CN",
+    "timeLimit": 12,
+    "difficulty": "Medium",
+    "description": "Practice routing, flow control, and delay-analysis style GATE questions.",
+    "questions": [
+      {
+        "question": "In a stop-and-wait protocol, if the round-trip propagation delay is much larger than the transmission time of a frame, the channel utilization is typically:",
+        "options": ["High and close to 100%", "Low because the sender remains idle for long periods", "Independent of propagation delay", "Equal to the frame error rate"],
+        "correctAnswer": "Low because the sender remains idle for long periods",
+        "explanation": "Stop-and-wait sends one frame and then waits for its acknowledgment. Large propagation delay causes long idle time, reducing utilization.",
+        "difficulty": "Medium",
+        "order": 1
+      },
+      {
+        "question": "Which routing algorithm is based on each node broadcasting the cost to its neighbors and computing shortest paths using a global view of the network?",
+        "options": ["Distance Vector", "Flooding", "Link State", "Source Routing"],
+        "correctAnswer": "Link State",
+        "explanation": "Link State routing advertises local link costs to all nodes, and each router runs a shortest-path algorithm such as Dijkstra.",
+        "difficulty": "Easy",
+        "order": 2
+      },
+      {
+        "question": "The transport-layer mechanism primarily responsible for adapting the sender's rate to the receiver's available buffer space is:",
+        "options": ["Congestion avoidance", "Flow control", "Error detection", "Multiplexing"],
+        "correctAnswer": "Flow control",
+        "explanation": "Flow control ensures the sender does not overwhelm the receiver by transmitting more data than the receiver can buffer.",
+        "difficulty": "Easy",
+        "order": 3
+      }
+    ]
+  },
+  {
+    "title": "GATE 2023 - Computer Networks",
+    "year": 2023,
+    "subject": "CN",
+    "timeLimit": 12,
+    "difficulty": "Hard",
+    "description": "Timed practice on subnetting, error control, and MAC protocols.",
+    "questions": [
+      {
+        "question": "A subnet mask of 255.255.255.224 provides how many usable host addresses per subnet?",
+        "options": ["14", "30", "32", "62"],
+        "correctAnswer": "30",
+        "explanation": "255.255.255.224 corresponds to /27, leaving 5 host bits. That gives 32 addresses, of which 30 are usable.",
+        "difficulty": "Medium",
+        "order": 1
+      },
+      {
+        "question": "Which protocol is specifically designed to avoid collisions by allowing a node to detect a busy medium and defer transmission?",
+        "options": ["CSMA", "Stop-and-Wait", "Go-Back-N", "UDP"],
+        "correctAnswer": "CSMA",
+        "explanation": "Carrier Sense Multiple Access checks whether the medium is busy before transmitting, reducing collisions.",
+        "difficulty": "Easy",
+        "order": 2
+      },
+      {
+        "question": "In Go-Back-N ARQ, if the sender window size is N and a frame is lost, the receiver typically:",
+        "options": ["Buffers all future frames and acknowledges them", "Discards out-of-order frames and expects retransmission from the lost frame onward", "Requests retransmission of only the lost frame", "Resets the connection"],
+        "correctAnswer": "Discards out-of-order frames and expects retransmission from the lost frame onward",
+        "explanation": "Go-Back-N accepts only the next expected frame. Frames received after a loss are discarded and the sender retransmits starting from the lost frame.",
+        "difficulty": "Hard",
+        "order": 3
+      }
+    ]
+  },
+  {
+    "title": "GATE 2024 - Operating Systems",
+    "year": 2024,
+    "subject": "OS",
+    "timeLimit": 12,
+    "difficulty": "Medium",
+    "description": "Focus on scheduling, deadlocks, and virtual memory concepts.",
+    "questions": [
+      {
+        "question": "Which CPU scheduling algorithm may cause starvation of long waiting processes if shorter jobs keep arriving?",
+        "options": ["Round Robin", "First Come First Served", "Shortest Job First", "Priority Scheduling with aging"],
+        "correctAnswer": "Shortest Job First",
+        "explanation": "Shortest Job First always chooses the job with the smallest burst time, which can postpone longer jobs indefinitely.",
+        "difficulty": "Easy",
+        "order": 1
+      },
+      {
+        "question": "A deadlock can occur only if which set of conditions holds simultaneously?",
+        "options": ["Mutual exclusion, hold and wait, no preemption, circular wait", "Mutual exclusion, preemption, circular wait", "Hold and wait, no preemption, fairness", "Circular wait, fairness, paging"],
+        "correctAnswer": "Mutual exclusion, hold and wait, no preemption, circular wait",
+        "explanation": "These are the four Coffman conditions required for deadlock.",
+        "difficulty": "Medium",
+        "order": 2
+      },
+      {
+        "question": "In demand paging, a page fault occurs when:",
+        "options": ["The page is present in main memory", "The requested page is not currently in main memory", "The TLB has a matching entry", "The CPU cache misses"],
+        "correctAnswer": "The requested page is not currently in main memory",
+        "explanation": "Demand paging loads a page into memory only when needed. Accessing a missing page triggers a page fault.",
+        "difficulty": "Easy",
+        "order": 3
+      }
+    ]
+  },
+  {
+    "title": "GATE 2023 - Operating Systems",
+    "year": 2023,
+    "subject": "OS",
+    "timeLimit": 12,
+    "difficulty": "Hard",
+    "description": "Practice process synchronization and memory management style questions.",
+    "questions": [
+      {
+        "question": "Which semaphore operation is used to enter a critical section when the semaphore value is positive?",
+        "options": ["signal", "wait", "broadcast", "yield"],
+        "correctAnswer": "wait",
+        "explanation": "The wait operation decrements the semaphore if it is positive and allows entry to the critical section.",
+        "difficulty": "Easy",
+        "order": 1
+      },
+      {
+        "question": "Belady's anomaly is associated with:",
+        "options": ["Disk scheduling", "CPU scheduling", "Page replacement", "Process creation"],
+        "correctAnswer": "Page replacement",
+        "explanation": "Belady's anomaly refers to the counterintuitive increase in page faults when more frames are allocated under some algorithms like FIFO.",
+        "difficulty": "Medium",
+        "order": 2
+      },
+      {
+        "question": "A system is in a safe state if:",
+        "options": ["No process holds any resource", "All resources are free", "There exists an order in which all processes can complete", "Deadlock has already occurred"],
+        "correctAnswer": "There exists an order in which all processes can complete",
+        "explanation": "A safe state guarantees a safe sequence of process execution exists such that each process can obtain its remaining resources and finish.",
+        "difficulty": "Hard",
+        "order": 3
+      }
+    ]
+  },
+  {
+    "title": "GATE 2024 - DBMS",
+    "year": 2024,
+    "subject": "DBMS",
+    "timeLimit": 12,
+    "difficulty": "Medium",
+    "description": "Work through normalization, indexing, and transactions-oriented PYQs.",
+    "questions": [
+      {
+        "question": "A relation is in BCNF if for every non-trivial functional dependency X -> Y:",
+        "options": ["Y is a prime attribute", "X is a superkey", "The relation is already in 2NF", "X and Y are disjoint"],
+        "correctAnswer": "X is a superkey",
+        "explanation": "BCNF requires that the determinant of every non-trivial functional dependency be a superkey.",
+        "difficulty": "Medium",
+        "order": 1
+      },
+      {
+        "question": "Which index structure keeps data entries sorted and supports logarithmic search efficiently?",
+        "options": ["Hash index", "B+ tree", "Bitmap index", "Linear list"],
+        "correctAnswer": "B+ tree",
+        "explanation": "B+ trees maintain sorted order and support efficient search, insertion, deletion, and range queries.",
+        "difficulty": "Easy",
+        "order": 2
+      },
+      {
+        "question": "The ACID property that ensures a transaction's effects are permanent after commit is:",
+        "options": ["Atomicity", "Consistency", "Isolation", "Durability"],
+        "correctAnswer": "Durability",
+        "explanation": "Durability guarantees committed changes survive crashes or power loss.",
+        "difficulty": "Easy",
+        "order": 3
+      }
+    ]
+  },
+  {
+    "title": "GATE 2023 - DBMS",
+    "year": 2023,
+    "subject": "DBMS",
+    "timeLimit": 12,
+    "difficulty": "Hard",
+    "description": "Challenge yourself with transaction, locking, and relational algebra practice.",
+    "questions": [
+      {
+        "question": "Conflict serializability of a schedule can be tested using:",
+        "options": ["Wait-for graph", "Precedence graph", "ER diagram", "Data flow graph"],
+        "correctAnswer": "Precedence graph",
+        "explanation": "A schedule is conflict-serializable if and only if its precedence graph is acyclic.",
+        "difficulty": "Medium",
+        "order": 1
+      },
+      {
+        "question": "Two-phase locking ensures:",
+        "options": ["Recoverability only", "Conflict serializability", "View serializability only", "Absence of cascading aborts automatically"],
+        "correctAnswer": "Conflict serializability",
+        "explanation": "Basic two-phase locking guarantees conflict serializability, though additional constraints are needed for stricter recoverability properties.",
+        "difficulty": "Hard",
+        "order": 2
+      },
+      {
+        "question": "Which relational algebra operation combines tuples from two relations based on a matching condition?",
+        "options": ["Projection", "Selection", "Join", "Division"],
+        "correctAnswer": "Join",
+        "explanation": "Join merges tuples from two relations when they satisfy the specified predicate.",
+        "difficulty": "Easy",
+        "order": 3
+      }
+    ]
+  }
+]
