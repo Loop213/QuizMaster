@@ -1,6 +1,6 @@
 client/node_modules
 client/dist
-client/.env
+client/
 server/node_modules
-server/.env
+server/
 npm-debug.log*
